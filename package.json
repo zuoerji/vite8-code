@@ -1,0 +1,8 @@
+{
+  "name": "vite8-course-demos",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
